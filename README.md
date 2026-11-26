@@ -268,7 +268,15 @@ This repository is created to collect information about vst plugins and digital 
 |  | Urban Puncher | [FX] | [Dynamics] | [Transient Shaper] |
 |  | VoxDucker | [FX] | [Dynamics] | [Sidechain Dynamics] |
 |  | WideFire | [FX] | [Stereo Width] | [Stereo Imager] |
-| Universal Audio | - | [FX] | [Delay] → [Special Delay] |
+| Universal Audio | Vibe Analog Machines | [FX] | [Drive & Color] | [Tape] |
+| | UADx 1176 | [FX] | [Dynamics] | [Analog Comperessor] |
+| | UADx 610-A Preamp and EQ | [FX] | [Mixing Console] | [Pre-Amp] |
+| | UADx 610-B Preamp and EQ | [FX] | [Mixing Console] | [Pre-Amp] |
+| | UADx Century Tube Channel Strip | [FX] | [Mixing Console] | [Channel Strips] |
+| | UADx Galaxy Tape Echo | [FX] | [Delay] | [Analog Delay] |
+| | UADx LA-2A (OPTO) | [FX] | [Dynamics] | [Analog Comperessor] |
+| | UADx Oxide Tape Recorder | [FX] | [Drive & Color] | [Tape] |
+| | UADx PolyMAX Synth | [Inst] | [Synthesizers] | [Analog Synthesizers] |
 | Vienna Symphonic Library (VSL) | :--- | :--- | :--- |
 | W.A. Production | Biggifier | [FX] | [Enhancers] | [One Knob] |
 | - | ChromaBox | [FX] | [Enhancers] | [Air/Presence] |
