@@ -145,6 +145,7 @@ This repository is created to collect information about vst plugins and digital 
 | - | HoRNet Butterfly | [FX] | [Mastering] | |
 | - | HoRNet Cassette644 | [FX] | [Drive & Color] | [Tape] |
 | - | HoRNet DeeLay | [FX] | [Delay] | [Analog Delay] |
+| - | HoRNet DynEq | [FX] | [EQ & Filters] | [Resonance Supressor] |
 | - | HoRNet ELM128MK2 | [FX] | [Utilities] | [Loudness Meter] |
 | - | HoRNet Filter Solo | [FX] | [EQ & Filters] | [Filter] |
 | - | HoRNet Graffio | [FX] | [Drive & Color] | [Saturation] |
