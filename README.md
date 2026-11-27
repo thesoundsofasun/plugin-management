@@ -70,7 +70,8 @@ This repository is created to collect information about vst plugins and digital 
 |  | (Amp Locker-Reamp) Hi-Clean | [FX] | [Guitar Amps & Pedals] | [Guitar Amp] |
 |  | (Amp Locker-Reamp) Invicto | [FX] | [Guitar Amps & Pedals] | [Guitar Amp] |
 |  | (Amp Locker-Reamp) Kovra | [FX] | [Guitar Amps & Pedals] | [Guitar Amp] |
-|  | (Amp Locker-Reamp)Special Drive | [FX] | [Guitar Amps & Pedals] | [Guitar Amp] |
+|  | (Amp Locker-Reamp) MrShall 2026BF | [FX] | [Guitar Amps & Pedals] | [Guitar Amp] |
+|  | (Amp Locker-Reamp) Special Drive | [FX] | [Guitar Amps & Pedals] | [Guitar Amp] |
 | Audiolatry | RetroSynth | [Inst] | [Rompler] | [Synthesizers] |
 | Audioloom | 8K | [FX] | [Mixing Console] | [Pre-Amp] |
 |  | AirXciter | [FX] | [Enhancers] | [Air/Presence] |
