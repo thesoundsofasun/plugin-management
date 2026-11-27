@@ -77,6 +77,7 @@ This repository is created to collect information about vst plugins and digital 
 |  | Box Of Color 1 | [FX] | [Special FX] | [Multi-FX] |
 |  | Busboy | [FX] | [Mixing Console] | [Channel Strips] |
 |  | Double Dare | [FX] | [Stereo Width] | [Doubler] |
+|  | DRUM BUS BUDDY | [FX] | [Dynamics] | [Analog Compressor] |
 |  | Epicizer | [FX] | [Special FX] |  |
 |  | ExoDelay | [FX] | [Delay] | [Analog Delay] |
 |  | Flattenstein | [FX] | [Dynamics] | [Analog Compressor] |
@@ -284,7 +285,7 @@ This repository is created to collect information about vst plugins and digital 
 | - | ChromaBox | [FX] | [Enhancers] | [Air/Presence] |
 | - | Combustor | [FX] | [Dynamics] | - |
 | - | DJFX | [FX] | [Special FX] | - |
-| - | Fundamental Bass | [FX] | [Enhancers] | Bass |
+| - | Fundamental Bass | [FX] | [Enhancers] | [Bass] |
 | - | Heat 2 | [FX] | [Drive & Color] | [Distortion & Fuzz] |
 | - | Helper Equalizer 2 | [FX] | [EQ & Filters] | [Parametric EQ] |
 | - | Helper Saturator 2 | [FX] | [Drive & Color] | [Saturation] |
@@ -306,5 +307,6 @@ This repository is created to collect information about vst plugins and digital 
 | - | Zqueezer | [FX] | [EQ & Filters] | [Filter] |
 | Waldorf | :--- | :--- | :--- |
 | Waves | :--- | :--- | :--- |
+|  | Rogue Pre Focus | [FX] | [Mixing Console] | [Pre-Amp] |
 | XLN Audio | :--- | :--- | :--- |
 | Yum Audio | :--- | :--- | :--- |
