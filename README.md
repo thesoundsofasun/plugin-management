@@ -79,6 +79,7 @@ This repository is created to collect information about vst plugins and digital 
 |  | Double Dare | [FX] | [Stereo Width] | [Doubler] |
 |  | Epicizer | [FX] | [Special FX] |  |
 |  | ExoDelay | [FX] | [Delay] | [Analog Delay] |
+|  | Flattenstein | [FX] | [Dynamics] | [Analog Compressor] |
 |  | Honeycomb Bass OD | [FX] | [Guitar Amps & Pedals] | [Guitar Pedals] |
 |  | MENACE | [FX] | [Drive & Color] | [Distortion & Fuzz] |
 |  | POLYRESONATOR | [FX] | [EQ & Filters] | [Resonator] |
