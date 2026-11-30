@@ -98,6 +98,7 @@ This repository is created to collect information about vst plugins and digital 
 |  | Valves | [FX] | [Drive & Color] | [Tube] |
 | Aurora DSP | Mammoth | [FX] | [Guitar Amps & Pedals] | [Bass Amp] |
 | Baby Audio | Comeback Kid | [FX] | [Delay] | [Analog Delay] |
+|  | Crystalline | [FX] | [Reverb] | [Algorithmic Reverb] |
 |  | I Heart NY | [FX] | [Dynamics] | [Transient Shaper] |
 |  | Spaced Out| [FX] | [Reverb] | [Algorithmic Reverb] |
 |  | Super VHS | [FX] | [Drive & Color] | [Tape] |
@@ -227,10 +228,11 @@ This repository is created to collect information about vst plugins and digital 
 | Positive Grid | :--- | :--- | :--- |
 | PreSonus | :--- | :--- | :--- |
 | Pulsar Audio | - | [FX] | [Delay] → [Special Delay] |
-| Purafied | - | [FX] | [Delay] → [Special Delay] |
-| Puremagnetik | - | [FX] | [Delay] → [Special Delay] |
+| Purafied | - | [FX] | [Delay] | [Special Delay] |
+| Puremagnetik | - | [FX] | [Delay] | [Special Delay] |
 | Rhodes | :--- | :--- | :--- |
 | Rob Papen | :--- | :--- | :--- |
+| Roland | JUNO-60 CHORUS | [FX] | [Modulation FX] | [Chorus & Ensemble] |
 | Safari Pedals | Gorilla Drive | [FX] | [Guitar Amps & Pedals] | [Guitar Pedals] |
 | | Gorilla Drive v2 | [FX] | [Guitar Amps & Pedals] | [Guitar Pedals] |
 | | HAWK Phaser | [FX] | [Guitar Amps & Pedals] | [Guitar Pedals] |
@@ -238,13 +240,13 @@ This repository is created to collect information about vst plugins and digital 
 | | The Camel Strip | [FX] | [Mixing Console] | [Channel Strips] |
 | | Time Machine | [FX] | [Dynamics] | [Analog Compressor] |
 | Schulz Audio | :--- | :--- | :--- |
-| Softube | - | [FX] | [Delay] → [Special Delay] |
+| Softube | - | [FX] | [Delay] | [Special Delay] |
 | Sonible | :--- | :--- | :--- |
-| Sonnox | - | [FX] | [Delay] → [Special Delay] |
-| SoundGhost | - | [FX] | [Delay] → [Special Delay] |
+| Sonnox | - | [FX] | [Delay] | [Special Delay] |
+| SoundGhost | - | [FX] | [Delay] | [Special Delay] |
 | SoundMorph | :--- | :--- | :--- |
-| Sound Particles | - | [FX] | [Delay] → [Special Delay] |
-| Soundtoys | - | [FX] | [Delay] → [Special Delay] |
+| Sound Particles | - | [FX] | [Delay] | [Special Delay] |
+| Soundtoys | - | [FX] | [Delay] | [Special Delay] |
 | Stagecraft Software | :--- | :--- | :--- |
 | STL Tones | :--- | :--- | :--- |
 | Streaky | :--- | :--- | :--- |
