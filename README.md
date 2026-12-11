@@ -126,6 +126,7 @@ This repository is created to collect information about vst plugins and digital 
 | - | Bloom Mura Masa Lite | [Inst] | [Romplers] | |
 | - | Bloom KSHMR Lite | [Inst] | [Romplers] | [Synthesizers] |
 | - | Bloom Palette Modular Lite | [Inst] | [Romplers] | [Synthesizers] |
+| - | Bloom Palette Object Lite | [Inst] | [Romplers] | [Synthesizers] |
 | - | Bloom Synth Atmosphere Lite  | [Inst] | [Romplers] | [Synthesizers] |
 | - | Evolve Alloy | [Inst] | [Romplers] | [Synthesizers] |
 | - | Evolve Alloy Lite | [Inst] | [Romplers] | [Synthesizers] |
