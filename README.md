@@ -193,7 +193,10 @@ This repository is created to collect information about vst plugins and digital 
 | Lunacy Audio | :--- | :--- | :--- |
 | Magix | :--- | :--- | :--- |
 | Martinic | - | [FX] | [Delay] → [Special Delay] |
-| Mastering The Mix | - | [FX] | [Delay] → [Special Delay] |
+| Mastering The Mix | ANIMATE | [FX] | [Dynamics] |
+| | BASSROOM | [FX] | [Enhancers] → [Bass] |
+| | EXPOSE 2 | [Standalone] | [Utilities] |
+| | LIMITER | [FX] | [Dynamics] → [Limiter] |
 | Master Tones | :--- | :--- | :--- |
 | McDSP (email) | :--- | :--- | :--- |
 | Melda Production | - | [FX] | [Delay] → [Special Delay] |
