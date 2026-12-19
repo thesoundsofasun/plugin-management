@@ -114,7 +114,6 @@ This repository is created to collect information about vst plugins and digital 
 | Cymatics | :--- | :--- | :--- |
 | DataMind Audio | Concatenator Mini | [FX] | [Special FX] | [Texturizer] |
 | Denise Audio | - | [FX] | [Delay] → [Special Delay] |
-| DSPTone | :--- | :--- | :--- |
 | Dystopian Waves (gumroad) | DroX II | [FX] | [Special FX] | Glitch |
 | Eventide Audio | - | [FX] | [Delay] → [Special Delay] |
 | Ewan Bristow | UZU | [FX] | [Modulation FX] | Phaser |
