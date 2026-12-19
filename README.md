@@ -286,7 +286,8 @@ This repository is created to collect information about vst plugins and digital 
 | - | UADx LA-2A (OPTO) | [FX] | [Dynamics] | [Analog Comperessor] |
 | - | UADx Oxide Tape Recorder | [FX] | [Drive & Color] | [Tape] |
 | - | UADx PolyMAX Synth | [Inst] | [Synthesizers] | [Analog Synthesizers] |
-| - | Vibe Analog Machines | [FX] | [Drive & Color] | [Tape] |
+| - | UADx Topline Vocal Tune | [FX] | [Enhancers] | [Vocals] |
+| - | UADx Vibe Analog Machines | [FX] | [Drive & Color] | [Tape] |
 | Vienna Symphonic Library (VSL) | :--- | :--- | :--- |
 | W.A. Production | Biggifier | [FX] | [Enhancers] | [One Knob] |
 | - | ChromaBox | [FX] | [Enhancers] | [Air/Presence] |
