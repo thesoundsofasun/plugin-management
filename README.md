@@ -315,6 +315,7 @@ This repository is created to collect information about vst plugins and digital 
 | - | Zqueezer | [FX] | [EQ & Filters] | [Filter] |
 | Waldorf | :--- | :--- | :--- |
 | Waves | :--- | :--- | :--- |
+|  | Curves Equator | [FX] | [EQ & Filters] | [Resonance Supressor] |
 |  | Rogue Pre Focus | [FX] | [Mixing Console] | [Pre-Amp] |
 | XLN Audio | :--- | :--- | :--- |
 | Yum Audio | :--- | :--- | :--- |
