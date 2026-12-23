@@ -204,7 +204,9 @@ This repository is created to collect information about vst plugins and digital 
 | MixWave | :--- | :--- | :--- |
 | Modalics | :--- | :--- | :--- |
 | Moog Music | - | [FX] | [Delay] → [Special Delay] |
-| Klevgränd | - | [FX] | [Delay] → [Special Delay] |
+| Klevgränd | DAW Cassette | [FX] | [Drive & Color] | [Tape] |
+| - | Degrader  | [FX] | [Drive & Color] | [Bitcrushers & Degraders] |
+| - | Speldosa | [Inst] | [Guitar & Plucked] | [Music Box] |
 | Martinic | - | [FX] | [Delay] → [Special Delay] |
 | Mastering The Mix | - | [FX] | [Delay] → [Special Delay] |
 | Melda Production | - | [FX] | [Delay] → [Special Delay] |
