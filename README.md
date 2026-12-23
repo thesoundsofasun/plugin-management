@@ -297,6 +297,7 @@ This repository is created to collect information about vst plugins and digital 
 | - | MultiBender Lite | [FX] | [Delay] | [Special Delay] |
 | - | Mutant Delay | [FX] | [Delay] | [Algorithmic Delay] |
 | - | Mutant Reverb | [FX] | [Reverb] | [Algorithmic Reverb] |
+| - | Noizzer | [FX] | [Special FX] | [Texturizer] |
 | - | Obsidian | [FX] | [Delay] | [Special Delay] |
 | - | Orchid | [FX] | [Modulation FX] | [Chorus & Ensemble] |
 | - | Outlaw | [FX] | [Dynamics] | Autogain |
