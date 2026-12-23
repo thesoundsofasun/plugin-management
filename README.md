@@ -186,6 +186,7 @@ This repository is created to collect information about vst plugins and digital 
 | - | Richter | [FX] | [Dynamics] → [Special Delay] |
 | - | Revolve | [FX] | [Reverb] → [Convolution Reverb] |
 | - | R0Verb | [FX] | [Delay] → [Special Delay] |
+| - | Speldosa | [Inst] | [Guitar & Plucked] | [Music Box] |
 | - | [Stark CM](https://drive.google.com/file/d/1kBHU9ZnEZW2loSFtyUuWxOfsJ7QVV7HS/view?usp=sharing) | [FX] | [Guitar Amps & Pedals] | [Guitar Amp] |
 | KV331 Audio | :--- | :--- | :--- |
 | LANDR | :--- | :--- | :--- |
@@ -203,14 +204,6 @@ This repository is created to collect information about vst plugins and digital 
 | Minimal Audio | - | [FX] | [Delay] → [Special Delay] |
 | MixWave | :--- | :--- | :--- |
 | Modalics | :--- | :--- | :--- |
-| Moog Music | - | [FX] | [Delay] → [Special Delay] |
-| Klevgränd | DAW Cassette | [FX] | [Drive & Color] | [Tape] |
-| - | Degrader  | [FX] | [Drive & Color] | [Bitcrushers & Degraders] |
-| - | Speldosa | [Inst] | [Guitar & Plucked] | [Music Box] |
-| Martinic | - | [FX] | [Delay] → [Special Delay] |
-| Mastering The Mix | - | [FX] | [Delay] → [Special Delay] |
-| Melda Production | - | [FX] | [Delay] → [Special Delay] |
-| Minimal Audio | - | [FX] | [Delay] → [Special Delay] |
 | Moog Music | - | [FX] | [Delay] → [Special Delay] |
 | Native Instruments | - | [FX] | [Delay] → [Special Delay] |
 | Nembrini Audio | :--- | :--- | :--- |
