@@ -179,15 +179,21 @@ This repository is created to collect information about vst plugins and digital 
 | - | Relay | [FX] | [Utilities] | [Gain & Pan] |
 | - | VEA | [FX] | [Enhancers] | [Vocals] |
 | Joey Sturgis Tones | :--- | :--- | :--- |
-| Karanyi Sounds | :--- | :--- | :--- |
+| Karanyi Sounds | Cloudmax Breeze Black Edition | [FX] | [Enhancers] | [Vocals] |
+|| Lofi Keys 2 | [Inst] | [Piano & Keys] ||
+|| Matra | [FX] | [Delay] | [Analog Delay] |
+|| Minipol (gumroad) | [Inst] | [Romplers] | [Synthesizers] |
+|| Polyscape Analogue MK2 | [Inst] | [Romplers] | [Synthesizers] |
+|| Technocolor | [FX] | [Drive & Color] | [Saturation] |
+|| Vapor Dimension | [FX] | [Modulation FX] | [Chorus & Ensemble] |
 | Kilohearts | - | [FX] | [Delay] → [Special Delay] |
 | Klevgränd | DAW Cassette | [FX] | [Drive & Color] → [Special Delay] |
-| - | Degrader | [FX] | [Drive & Color] → [Special Delay] |
-| - | Richter | [FX] | [Dynamics] → [Special Delay] |
-| - | Revolve | [FX] | [Reverb] → [Convolution Reverb] |
-| - | R0Verb | [FX] | [Delay] → [Special Delay] |
-| - | Speldosa | [Inst] | [Guitar & Plucked] | [Music Box] |
-| - | [Stark CM](https://drive.google.com/file/d/1kBHU9ZnEZW2loSFtyUuWxOfsJ7QVV7HS/view?usp=sharing) | [FX] | [Guitar Amps & Pedals] | [Guitar Amp] |
+|| Degrader | [FX] | [Drive & Color] → [Special Delay] |
+|| Richter | [FX] | [Dynamics] → [Special Delay] |
+|| Revolve | [FX] | [Reverb] → [Convolution Reverb] |
+|| R0Verb | [FX] | [Delay] → [Special Delay] |
+|| Speldosa | [Inst] | [Guitar & Plucked] | [Music Box] |
+|| [Stark CM](https://drive.google.com/file/d/1kBHU9ZnEZW2loSFtyUuWxOfsJ7QVV7HS/view?usp=sharing) | [FX] | [Guitar Amps & Pedals] | [Guitar Amp] |
 | KV331 Audio | :--- | :--- | :--- |
 | LANDR | :--- | :--- | :--- |
 | Lunacy Audio | :--- | :--- | :--- |
