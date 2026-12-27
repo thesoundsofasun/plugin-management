@@ -122,6 +122,7 @@ This repository is created to collect information about vst plugins and digital 
 | - | Bloom Bass Impulse Lite | [Inst] | [Romplers] | [Synthesizers] |
 | - | Bloom Drum Machine Lite | [Inst] | [Romplers] | [Drums] |
 | - | Bloom Drum Percussion Lite | [Inst] | [Romplers] | [Drums] |
+| - | Bloom Ensemble Strings Lite | [Inst] | [Romplers] | [Strings] |
 | - | Bloom Mura Masa Lite | [Inst] | [Romplers] | |
 | - | Bloom KSHMR Lite | [Inst] | [Romplers] | [Synthesizers] |
 | - | Bloom Palette Modular Lite | [Inst] | [Romplers] | [Synthesizers] |
